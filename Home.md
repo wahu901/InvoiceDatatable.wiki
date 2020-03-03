@@ -1,4 +1,4 @@
-Welcome to the InvoiceDatatable wiki!
+.Net Razor page with jQuery Datatable
 
 Reference Documents:
 
